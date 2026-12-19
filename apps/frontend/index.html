@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donaciones · En Vivo Valencia</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>✳ En Vivo Valencia</strong><small>● &nbsp;Modo de prueba</small></header>
+<main>
+<section>
+<h1>Haz crecer la <br>comunidad<span>.</span></h1>
+<p>Con tu donación apoyas las actividades y los proyectos de En Vivo Valencia.</p>
+<svg viewBox="0 0 450 250" aria-hidden="true">
+<defs><clipPath id="arch"><path d="M0 250a225 235 0 0 1 450 0Z"/></clipPath></defs>
+<g clip-path="url(#arch)">
+<rect width="450" height="250" fill="#ffe5bf"/>
+<circle cx="289" cy="106" r="63" fill="#ff764e"/>
+<path fill="#ed9863" d="M0 180L90 135V165H144V119H162V92H165V119H181V174H210V150H260V174H450V250H0"/>
+<path fill="#137366" d="M0 162Q100 220 220 185T450 148V250H0"/>
+<path fill="#074938" d="M0 187Q120 139 270 206T450 185V250H0M92 200Q106 140 92 94Q136 47 157 102Q132 88 100 101Q148 102 131 146Q117 112 97 103Q67 114 60 150Q41 110 87 99Q59 88 32 111Q51 64 91 94Q65 34 119 35Q91 62 96 91Q122 154 110 200"/>
+<path stroke="#fff1cd" stroke-width="4" fill="none" d="M243 198h75m-46 12h75m-28 12h71M202 81q8-11 17 0q6-13 18-11"/>
+</g></svg>
+</section>
+<form>
+<h2>Tu donación</h2>
+<p id="status" role="status"></p>
+<label>Destino de la donación<select name="destination" required></select></label>
+<fieldset><legend>Frecuencia</legend>
+<label><input type="radio" name="frequency" value="once" checked>Puntual</label>
+<label><input type="radio" name="frequency" value="monthly">Mensual</label></fieldset>
+<fieldset><legend>Importe</legend>
+<label><input type="radio" name="amount" value="10">10 €</label>
+<label><input type="radio" name="amount" value="25" checked>25 €</label>
+<label><input type="radio" name="amount" value="50">50 €</label>
+<label><input type="radio" name="amount" value="other">Otro</label></fieldset>
+<label hidden id="custom">Importe en euros (1–10.000)<input name="other" required disabled inputmode="decimal" pattern="[0-9]+([.,][0-9]{1,2})?"></label>
+<div><label>Nombre<input name="first" autocomplete="given-name" required maxlength="80"></label>
+<label>Apellidos<input name="last" autocomplete="family-name" required maxlength="80"></label></div>
+<label>Correo electrónico<input name="email" type="email" autocomplete="email" required></label>
+<button>Revisar donación &nbsp; →</button>
+<footer>Pago seguro con <b>Stripe</b></footer>
+</form>
+</main>
+<dialog><h2>Resumen de tu donación</h2><p id="details"></p><p id="error" role="alert"></p>
+<button id="pay">Continuar a Stripe →</button><button id="edit">Editar datos</button></dialog>
+<script type="module" src="app.js"></script>
+</html>

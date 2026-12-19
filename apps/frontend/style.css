@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{margin:0;background:#faf7ed;color:#093f35;font:16px Arial,sans-serif}
+header,main{max-width:1100px;margin:auto;padding:26px 4%;display:flex;align-items:center;justify-content:space-between;gap:6%}
+strong{font-size:22px;letter-spacing:-1px}
+small{background:#ffead2;color:#8e411e;border-radius:20px;padding:8px 13px}
+section{width:44%}
+h1{font-size:clamp(38px,5vw,65px);letter-spacing:-.06em;line-height:1;margin:0}
+span{color:coral}
+p{font-size:18px;line-height:1.55;white-space:pre-line}
+svg{width:100%;margin-top:20px}
+form,dialog{background:white;border:1px solid #e4e6dc;border-radius:24px;padding:32px;width:50%;box-shadow:0 12px 40px #1738270a;color:inherit}
+dialog{width:min(440px,94%)}
+dialog::backdrop{background:#082f2988}
+h2{margin:0;letter-spacing:-1px;font-size:28px}
+fieldset,div{display:flex;gap:9px;border:none;padding:0;margin:0;min-width:0}
+label,legend{font-size:14px;font-weight:bold;flex:1;min-width:0;padding:0}
+form>label:not([hidden]),fieldset,div,button{display:block;margin-top:19px}
+fieldset,div{display:flex}
+input,select,fieldset label,button{display:block;background:white;width:100%;padding:13px 10px;border:1px solid #cdd7d2;border-radius:10px;font:16px Arial;color:inherit;margin-top:7px;min-width:0}
+fieldset label,button{text-align:center;cursor:pointer;font-weight:bold}
+fieldset label{position:relative}
+input[type=radio]{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;height:100%}
+label:has(:checked){background:#e2f5eb;box-shadow:inset 0 0 0 1px #007358;border-color:#007358}
+label:has(:focus-visible){outline:2px solid teal}
+button{background:#075847;color:white;margin-top:22px;padding:16px;border:none}
+button:hover{background:#093f35}
+button:disabled{opacity:.55}
+#edit{color:inherit;background:white;margin:0}
+footer{text-align:center;font-size:13px;margin-top:14px}
+#error,#status{font-size:14px;color:#963915}
+@media(max-width:760px){
+main{display:block;padding-top:10px}
+section,form{width:100%}
+svg,br{display:none}
+form{padding:20px}
+strong{font-size:18px}
+small{font-size:11px}
+fieldset label{padding-inline:3px}
+}
